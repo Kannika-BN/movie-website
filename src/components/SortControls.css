@@ -1,0 +1,35 @@
+/* src/components/SortControls.css */
+.sort-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.sort-panel {
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-select {
+  background: transparent;
+  border: none;
+  color: var(--accent-cyan);
+  outline: none;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.sort-select option {
+  background: var(--bg-dark);
+  color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+  .sort-controls {
+    justify-content: center;
+  }
+}
